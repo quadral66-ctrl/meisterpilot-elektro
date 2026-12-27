@@ -1,0 +1,25 @@
+{
+  "name": "MeisterPilot Elektro",
+  "short_name": "MeisterPilot",
+  "description": "Elektromeister-Vorbereitung mit Rechner, Lektionen und Aufgaben",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1525",
+  "theme_color": "#101d32",
+  "lang": "de-DE",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

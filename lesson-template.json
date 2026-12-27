@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "lessons": [
+    {
+      "id": "m11-beispiel-zusatzlektion",
+      "version": 1,
+      "title": "Beispiel für eine Zusatzlektion",
+      "intro": "Diese Datei zeigt, wie sich neue Lektionen in die App importieren lassen.",
+      "minutes": 15,
+      "level": "Grundlagen",
+      "tags": ["Beispiel"],
+      "prereqs": ["m01-groessen"],
+      "theory": [
+        {"heading": "Beispiel", "text": "Bei einer ohmschen Last gilt U = R · I."}
+      ],
+      "exercises": [
+        {"id": "m11-beispiel-e1", "q": "Ein Widerstand mit 5 Ω wird von 3 A durchflossen. Wie groß ist die Spannung?", "answer": 15, "unit": "V", "tol": 0.01, "hint": "U = R · I", "solution": "U = 5 Ω · 3 A = 15 V."}
+      ]
+    }
+  ]
+}

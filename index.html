@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+  <meta name="theme-color" content="#101d32"/>
+  <meta name="description" content="MeisterPilot Elektro: Elektromeister lernen mit Taschenrechner und Fortschritt – offline nutzbar."/>
+  <title>MeisterPilot Elektro</title>
+  <link rel="manifest" href="manifest.webmanifest"/>
+  <link rel="icon" href="icon-192.png" type="image/png"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="layout">
+    <header class="topbar">
+      <div class="brand"><div class="logo" aria-hidden="true">ϟ</div><div><strong>MeisterPilot <span>Elektro</span></strong><small>DEIN WEG ZUM MEISTER · 2027</small></div></div>
+      <span class="offline-pill" id="network-status">Offline-fähig</span>
+    </header>
+    <main id="view" tabindex="-1" aria-live="polite"></main>
+    <nav class="bottomnav" aria-label="Hauptnavigation">
+      <button data-nav="home" class="navbtn" aria-label="Übersicht"><span class="navico">⌂</span><span>Start</span></button>
+      <button data-nav="learn" class="navbtn" aria-label="Lektionen"><span class="navico">▤</span><span>Lernen</span></button>
+      <button data-nav="calc" class="navbtn" aria-label="Taschenrechner"><span class="navico">⊞</span><span>Rechner</span></button>
+      <button data-nav="review" class="navbtn" aria-label="Wiederholung"><span class="navico">↻</span><span>Üben</span></button>
+      <button data-nav="info" class="navbtn" aria-label="Normen und Einstellungen"><span class="navico">ⓘ</span><span>Wissen</span></button>
+    </nav>
+    <div id="calc-drawer" class="calc-drawer" aria-hidden="true"><div class="drawer-panel"><div class="drawerhead"><strong>Taschenrechner</strong><button class="iconbutton" data-close-drawer aria-label="Rechner schließen">✕</button></div><div id="drawer-calc"></div></div></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </div>
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
